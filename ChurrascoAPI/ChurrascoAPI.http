@@ -1,0 +1,6 @@
+@ChurrascoAPI_HostAddress = http://localhost:5115
+
+GET {{ChurrascoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
